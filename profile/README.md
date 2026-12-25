@@ -3,10 +3,18 @@
   <h1>Nebrix Software Solutions</h1>
 </div>
 
-Welcome to the GitHub home of **Nebrix Software Solutions**. Our team uses this space to develop software and share public releases, documentation, and examples as they become available.
+We build custom software for businesses. We help teams replace manual work, connect the tools they already use, and give customers easier ways to book, buy, and manage services.
 
-### Reporting a bug
+## What we build
 
-Open an issue in the affected public repository if its issue tracker is enabled. Include the version, steps to reproduce the problem, and what you expected to happen. Remove credentials and personal data from logs and screenshots.
+| Service | Examples |
+| --- | --- |
+| Web and mobile applications | Customer portals, booking systems, and online storefronts |
+| Business management software | Point-of-sale systems, inventory tracking, and operations dashboards |
+| Integrations and automation | APIs that connect orders, update stock, and generate reports |
 
-For a security vulnerability, use **Security → Report a vulnerability** when available. Keep exploit details out of public issues.
+## How we work
+
+We start by mapping a workflow with the people who use it. Then we build a working version, test it against real business requirements, and refine it with feedback before deployment and handover.
+
+We keep client code, project documentation, and business data private.
