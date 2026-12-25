@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/Nebrix-Software-Solutions/.github/main/assets/nebrix-logo-full.png" alt="Nebrix Software Solutions" width="310">
   <h1>Custom software built around your business.</h1>
   <p>We build web and mobile apps, business systems, and integrations that fit how your team works.</p>
-  <p><a href="mailto:nebrix.egy@gmail.com"><strong>Start a project</strong> · nebrix.egy@gmail.com</a></p>
+  <p><a href="https://nebrix.pages.dev/"><strong>Visit our website</strong></a> · <a href="mailto:nebrix.egy@gmail.com">nebrix.egy@gmail.com</a></p>
 </div>
 
 ## What we build
